@@ -327,14 +327,16 @@
       20      rprojroot::find_root_file (12)         NULL      expfun
       21           rprojroot::find_root (17)         NULL      expfun
       22    rprojroot::as_root_criterion (1)         NULL      expfun
-      23      rprojroot:::get_start_path (8)         NULL    unexpfun
-      24          rprojroot:::is_fs_root (2)         NULL    unexpfun
-      25    rprojroot:::is_absolute_path (1)         NULL    unexpfun
-      26               rprojroot:::path (15)         NULL    unexpfun
-      27 rprojroot:::make_fix_root_file (17)         NULL    unexpfun
-      28           rprojroot::find_root (17)         NULL      expfun
-      29    rprojroot:::is_absolute_path (1)         NULL    unexpfun
-      30               rprojroot:::path (15)         NULL    unexpfun
+      23     rprojroot:::get_start_path (14)         NULL    unexpfun
+      24     rprojroot:::stop_start_path (2)         NULL    unexpfun
+      25           rprojroot:::user_call (8)         NULL    unexpfun
+      26          rprojroot:::is_fs_root (2)         NULL    unexpfun
+      27    rprojroot:::is_absolute_path (1)         NULL    unexpfun
+      28               rprojroot:::path (15)         NULL    unexpfun
+      29 rprojroot:::make_fix_root_file (17)         NULL    unexpfun
+      30           rprojroot::find_root (17)         NULL      expfun
+      31    rprojroot:::is_absolute_path (1)         NULL    unexpfun
+      32               rprojroot:::path (15)         NULL    unexpfun
                                parent_header parent_style
       1                                   NA           NA
       2                            i_am (14)       expfun
@@ -359,13 +361,15 @@
       21      rprojroot::find_root_file (12)       expfun
       22           rprojroot::find_root (17)       expfun
       23           rprojroot::find_root (17)       expfun
-      24           rprojroot::find_root (17)       expfun
-      25      rprojroot::find_root_file (12)       expfun
-      26 rprojroot:::make_find_root_file (4)     unexpfun
-      27      rprojroot::root_criterion (13)       expfun
-      28 rprojroot:::make_fix_root_file (17)     unexpfun
-      29 rprojroot:::make_fix_root_file (17)     unexpfun
-      30      rprojroot::root_criterion (13)       expfun
+      24     rprojroot:::get_start_path (14)     unexpfun
+      25     rprojroot:::stop_start_path (2)     unexpfun
+      26           rprojroot::find_root (17)       expfun
+      27      rprojroot::find_root_file (12)       expfun
+      28 rprojroot:::make_find_root_file (4)     unexpfun
+      29      rprojroot::root_criterion (13)       expfun
+      30 rprojroot:::make_fix_root_file (17)     unexpfun
+      31 rprojroot:::make_fix_root_file (17)     unexpfun
+      32      rprojroot::root_criterion (13)       expfun
                                                                                                       code
       1                                                                               [<expfun> i_am (14)]
       2                                                     [<expfun> i_am (14)] -> [<expfun> dr_here (1)]
@@ -389,14 +393,16 @@
       20     [<unexpfun> rprojroot:::make_find_root_file (4)] -> [<expfun> rprojroot::find_root_file (12)]
       21                 [<expfun> rprojroot::find_root_file (12)] -> [<expfun> rprojroot::find_root (17)]
       22               [<expfun> rprojroot::find_root (17)] -> [<expfun> rprojroot::as_root_criterion (1)]
-      23               [<expfun> rprojroot::find_root (17)] -> [<unexpfun> rprojroot:::get_start_path (8)]
-      24                   [<expfun> rprojroot::find_root (17)] -> [<unexpfun> rprojroot:::is_fs_root (2)]
-      25        [<expfun> rprojroot::find_root_file (12)] -> [<unexpfun> rprojroot:::is_absolute_path (1)]
-      26            [<unexpfun> rprojroot:::make_find_root_file (4)] -> [<unexpfun> rprojroot:::path (15)]
-      27     [<expfun> rprojroot::root_criterion (13)] -> [<unexpfun> rprojroot:::make_fix_root_file (17)]
-      28          [<unexpfun> rprojroot:::make_fix_root_file (17)] -> [<expfun> rprojroot::find_root (17)]
-      29 [<unexpfun> rprojroot:::make_fix_root_file (17)] -> [<unexpfun> rprojroot:::is_absolute_path (1)]
-      30                   [<expfun> rprojroot::root_criterion (13)] -> [<unexpfun> rprojroot:::path (15)]
+      23              [<expfun> rprojroot::find_root (17)] -> [<unexpfun> rprojroot:::get_start_path (14)]
+      24      [<unexpfun> rprojroot:::get_start_path (14)] -> [<unexpfun> rprojroot:::stop_start_path (2)]
+      25            [<unexpfun> rprojroot:::stop_start_path (2)] -> [<unexpfun> rprojroot:::user_call (8)]
+      26                   [<expfun> rprojroot::find_root (17)] -> [<unexpfun> rprojroot:::is_fs_root (2)]
+      27        [<expfun> rprojroot::find_root_file (12)] -> [<unexpfun> rprojroot:::is_absolute_path (1)]
+      28            [<unexpfun> rprojroot:::make_find_root_file (4)] -> [<unexpfun> rprojroot:::path (15)]
+      29     [<expfun> rprojroot::root_criterion (13)] -> [<unexpfun> rprojroot:::make_fix_root_file (17)]
+      30          [<unexpfun> rprojroot:::make_fix_root_file (17)] -> [<expfun> rprojroot::find_root (17)]
+      31 [<unexpfun> rprojroot:::make_fix_root_file (17)] -> [<unexpfun> rprojroot:::is_absolute_path (1)]
+      32                   [<expfun> rprojroot::root_criterion (13)] -> [<unexpfun> rprojroot:::path (15)]
     Code
       flow_view_deps(`%in%`, out = "data")
     Output
